@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Orbit
 
-## Getting Started
+Orbit is an AI-powered productivity and project management workspace designed for modern engineering and creative teams. Built with Next.js and integrated with Google Gemini, Orbit combines intuitive task management, project organization, note-taking, and conversational AI assistance into a cohesive, fast, and polished interface.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Dashboard**: Overview of your workspace stats, recent activity, and quick navigation.
+- **Projects**: Organize work streams and group related tasks.
+- **Tasks**: Create, filter (All, Pending, Completed), toggle status, assign priorities, and manage tasks with local persistence.
+- **Notes**: Capture ideas, meeting minutes, and quick thoughts.
+- **AI Assistant**: Conversational workspace companion powered by Google Gemini (`gemini-3.5-flash-lite`) supporting real-time prompts, loading states, and chat history management.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **Library**: [React 19](https://react.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **AI SDK**: [@google/genai](https://www.npmjs.com/package/@google/genai)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Persistence & Storage
 
-## Learn More
+Orbit is designed to run completely client-side without requiring a backend database or authentication setup. All workspace data (tasks, projects, notes) is automatically persisted using browser `localStorage`.
 
-To learn more about Next.js, take a look at the following resources:
+## 🤖 Gemini API Integration
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The AI Assistant communicates via a secure Next.js server-side API route (`/api/ai`) which validates incoming prompts and interacts directly with Google's Gemini SDK (`@google/genai`) using the `gemini-3.5-flash-lite` model.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Getting Started
 
-## Deploy on Vercel
+### Prerequisites
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Ensure you have [Node.js](https://nodejs.org/) (v18+) installed.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Installation
+
+1. Clone the repository and navigate to the project directory:
+   ```bash
+   cd ai-workspace
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Configure environment variables:
+   Create a `.env.local` file in the root directory and add your Google Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+4. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📸 Screenshots & Demo
+
+> **[Placeholder: Screenshots of Dashboard, Tasks, and AI Assistant]**
+
+> **[Placeholder: Demo Video / GIF]**
+
+## 📄 License
+
+This project is licensed under the MIT License.
